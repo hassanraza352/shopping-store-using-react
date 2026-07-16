@@ -63,8 +63,6 @@ function decrease(id) {
       increase={increase}
       decrease={decrease}
     />
-
-
       }
 />
       <Route
@@ -74,8 +72,7 @@ function decrease(id) {
     cart={cart}
     />
   }
-
-      />
+  />
 
       </Routes>
 
