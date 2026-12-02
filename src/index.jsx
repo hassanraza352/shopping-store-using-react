@@ -110,14 +110,14 @@ function addToCart(product) {
 <section className="hero">
   <div className="container">
     <div className="hero-copy">
-      <img width="50%" src="image.jpg" alt="Urban Wear Collection" className="hero-image" />
+      <img width="50%" src="image.webp" alt="Urban Wear Collection" className="hero-image" />
       <span className="eyebrow">New Season Collection</span>
       <h1>Upgrade Your Style</h1>
       <p>Discover the latest trends in clothing. Look good, feel great.</p>
       <a href="#shop" className="btn btn-primary">Shop Now</a>
      </div>
     <div className="hero-visual">   
-      <img src="2nd_image.jpg" alt="Urban Wear Collection" className="hero-image.jpg" viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="2.2"style={{ color: "#e4e2dd" }}/>
+      <img src="2nd_image.webp" alt="Urban Wear Collection" className="hero-image" viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="2.2"style={{ color: "#e4e2dd" }}/>
   </div>
   </div> 
 </section>
@@ -152,32 +152,32 @@ function addToCart(product) {
     </div>
     <div className="cat-grid">
       <a href="#mens" className="cat-card">
-        <div className="cat-thumb"><img src="men.jpg" alt="Men" className="cat-image"/></div>
+        <div className="cat-thumb"><img src="men.webp" alt="Men" className="cat-image"/></div>
         <span>Men</span>
       </a>
       <a href="#women" className="cat-card">
         <div className="cat-thumb">
-          <img src="women.jpg" alt="Women" className="cat-image"/>
+          <img src="women.webp" alt="Women" className="cat-image"/>
         </div>
         <span>Women</span>
       </a>
       <a href="#hoodies" className="cat-card">
-        <div className="cat-thumb"><img src="hoodie.jpg" alt="hoodies" className="cat-image"/></div>
+        <div className="cat-thumb"><img src="hoodie.webp" alt="hoodies" className="cat-image"/></div>
         <span>Hoodies</span>
       </a>
       <a href="#shirts" className="cat-card">
-        <div className="cat-thumb"><img src="tshirt.jpg" alt="T-shirt" className="cat-image"/></div>
+        <div className="cat-thumb"><img src="tshirt.webp" alt="T-shirt" className="cat-image"/></div>
         <span>T-Shirts</span>
       </a>
       <a href="#jeans" className="cat-card">
         <div className="cat-thumb">
-          <img src="jeans.jpg" alt="jeans" className="cat-image"/>
+          <img src="jeans.webp" alt="jeans" className="cat-image"/>
 </div>
         <span>Jeans</span>
       </a>
       <a href="#clothes" className="cat-card">
         <div className="cat-thumb">
-          <img src="clothes.jpg" alt="clothes" className="cat-image"/>
+          <img src="clothes.webp" alt="clothes" className="cat-image"/>
         </div>
         <span>clothes</span>
       </a>

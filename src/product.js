@@ -2,7 +2,7 @@ const Products = [
   {
     id: 1,
     name: "white-grey Hoodie",
-    img: "hoodie1.jpg",
+    img: "hoodie1.webp",
     category: "hoodies",
     description: "Soft fleece hoodie for everyday comfort",
     price: 1499,
@@ -12,7 +12,7 @@ const Products = [
    {
     id: 2,
     name: "grey Hoodie",
-    img: "hoodie2.jpg",
+    img: "hoodie2.webp",
     category: "hoodies",
     description: "Soft fleece hoodie for men",
     price: 1499,
@@ -22,7 +22,7 @@ const Products = [
   {
     id: 3,
     name: "baggy style Hoodie",
-    img: "hoodie3.jpg",
+    img: "hoodie3.webp",
     category: "hoodies",
     description: "Oversized baggy hoodie for street style",
     price: 2500,
@@ -32,7 +32,7 @@ const Products = [
   {
     id: 4,
     name: "Black Hoodie",
-    img: "hoodie4.jpg",
+    img: "hoodie4.webp",
     category: "hoodies",
     description: "Classic black hoodie with soft fabric",
     price: 2430,
@@ -43,7 +43,7 @@ const Products = [
   // Women
   {
     id: 5,
-    img: "womens1.jpg",
+    img: "womens1.webp",
     name: "bonanza suit 3-piece",
     category: "women",
     description: "Elegant 3-piece stitched suit",
@@ -53,7 +53,7 @@ const Products = [
   },
   {
     id: 6,
-    img: "women2.jpg",
+    img: "women2.webp",
     name: "girl suit",
     category: "women",
     description: "Comfortable casual wear for girls",
@@ -63,7 +63,7 @@ const Products = [
   },
   {
     id: 7,
-    img: "women3.jpg",
+    img: "women3.webp",
     name: "nishat suit",
     category: "women",
     description: "Premium embroidered Nishat suit",
@@ -73,7 +73,7 @@ const Products = [
   },
   {
     id: 8,
-    img: "women4.jpg",
+    img: "women4.webp",
     name: "jeans shirt",
     category: "women",
     description: "Stylish denim shirt for women",
@@ -85,7 +85,7 @@ const Products = [
   // T-Shirts
   {
     id: 9,
-    img: "tshirts1.jpg",
+    img: "tshirts1.webp",
     name: "black t shirt",
     category: "tshirt",
     description: "Comfortable black cotton T-shirt",
@@ -95,7 +95,7 @@ const Products = [
   },
   {
     id: 10,
-    img: "tshirts2.jpg",
+    img: "tshirts2.webp",
     name: "blue baggy t shirt",
     category: "tshirt",
     description: "Oversized blue streetwear T-shirt",
@@ -105,7 +105,7 @@ const Products = [
   },
   {
     id: 11,
-    img: "tshirts4.jpg",
+    img: "tshirts4.webp",
     name: "white t shirt",
     category: "tshirt",
     description: "Classic white everyday T-shirt",
@@ -115,7 +115,7 @@ const Products = [
   },
   {
     id: 12,
-    img: "tshirts3.jpg",
+    img: "tshirts3.webp",
     name: "stylish t shirt",
     category: "tshirt",
     description: "Modern printed fashion T-shirt",
@@ -129,7 +129,7 @@ const Products = [
     id: 13,
     name: "men shirt",
     category: "men",
-    img: "mens2.jpg",
+    img: "mens2.webp",
     description: "Slim fit formal shirt for men",
     price: 999,
     isNew: false,
@@ -139,7 +139,7 @@ const Products = [
     id: 14,
     name: "casual shirt",
     category: "men",
-    img: "mens3.jpg",
+    img: "mens3.webp",
     description: "Lightweight casual shirt",
     price: 800,
     isNew: true,
@@ -149,7 +149,7 @@ const Products = [
     id: 15,
     name: "casual shirt summer",
     category: "men",
-    img: "mens4.jpg",
+    img: "mens4.webp",
     description: "Breathable summer cotton shirt",
     price: 1490,
     isNew: false,
@@ -159,7 +159,7 @@ const Products = [
     id: 16,
     name: "casual shirt office",
     category: "men",
-    img: "mens1.jpg",
+    img: "mens1.webp",
     description: "Office wear premium shirt",
     price: 2050,
     isNew: true,
@@ -171,7 +171,7 @@ const Products = [
     id: 17,
     name: "pant coat",
     category: "clothes",
-    img: "clothes2.jpg",
+    img: "clothes2.webp",
     description: "Premium formal pant coat",
     price: 2100,
     isNew: false,
@@ -181,7 +181,7 @@ const Products = [
     id: 18,
     name: "kids wear",
     category: "clothes",
-    img: "clothes1.jpg",
+    img: "clothes1.webp",
     description: "Comfortable clothing for kids",
     price: 2200,
     isNew: true,
@@ -191,7 +191,7 @@ const Products = [
     id: 19,
     name: "kids summer",
     category: "clothes",
-    img: "clothes3.jpg",
+    img: "clothes3.webp",
     description: "Lightweight summer kids outfit",
     price: 2400,
     isNew: true,
@@ -201,7 +201,7 @@ const Products = [
     id: 20,
     name: "baggy lining shirt",
     category: "clothes",
-    img: "clothes4.jpg",
+    img: "clothes4.webp",
     description: "Trendy striped baggy shirt",
     price: 2590,
     isNew: false,
@@ -211,7 +211,7 @@ const Products = [
   // New Arrival
   {
     id: 21,
-    img: "newarrival1.jpg",
+    img: "newarrival1.webp",
     name: "sapphire suit",
     category: "newarrival",
     description: "Latest Sapphire designer collection",
@@ -221,7 +221,7 @@ const Products = [
   },
   {
     id: 22,
-    img: "newarrival2.jpg",
+    img: "newarrival2.webp",
     name: "white shirt",
     category: "newarrival",
     description: "Fresh arrival premium white shirt",
@@ -231,7 +231,7 @@ const Products = [
   },
   {
     id: 23,
-    img: "newarrival3.jpg",
+    img: "newarrival3.webp",
     name: "shirt",
     category: "newarrival",
     description: "New fashion casual shirt",
@@ -241,7 +241,7 @@ const Products = [
   },
   {
     id: 24,
-    img: "newarrival4.jpg",
+    img: "newarrival4.webp",
     name: "kids mehndi dress",
     category: "newarrival",
     description: "Traditional kids mehndi dress",
@@ -253,7 +253,7 @@ const Products = [
   // Jeans
   {
     id: 25,
-    img: "jeans.jpg",
+    img: "jeans.webp",
     name: "blue jeans",
     category: "jeans",
     description: "Classic blue denim jeans",
@@ -263,7 +263,7 @@ const Products = [
   },
   {
     id: 26,
-    img: "jeans5.jpg",
+    img: "jeans5.webp",
     name: "black jeans",
     category: "jeans",
     description: "Stretchable slim fit jeans",
@@ -273,7 +273,7 @@ const Products = [
   },
   {
     id: 27,
-    img: "jeans2.jpg",
+    img: "jeans2.webp",
     name: "ripped jeans",
     category: "jeans",
     description: "Stylish ripped denim jeans",
@@ -283,7 +283,7 @@ const Products = [
   },
   {
     id: 28,
-    img: "jeans3.jpg",
+    img: "jeans3.webp",
     name: "baggy jeans",
     category: "jeans",
     description: "Relaxed fit baggy denim jeans",

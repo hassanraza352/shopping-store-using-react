@@ -62,7 +62,7 @@ const total = subtotal + shipping + tax;
       <strong>Get 20% Off now</strong>
       <span>On your first order</span>
       <div className="thumb">
-        <img src="brand.jpg" />
+        <img src="brand.webp" />
       </div>
       <Link to="/#shop" className="btn btn-outline btn-sm" style={{
   borderColor: "white",
